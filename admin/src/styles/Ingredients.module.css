@@ -1,0 +1,7 @@
+.page{padding:12px}
+.form{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.form input,.form textarea,.form select{padding:8px;border:1px solid #ddd;border-radius:6px}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:10px;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center}
+.actions{display:flex;gap:8px}
+.row{display:flex;align-items:center;gap:6px}

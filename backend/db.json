@@ -1,0 +1,27 @@
+{
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "Espresso Shot",
+      "price": 2.5,
+      "description": "Strong espresso base",
+      "isInStock": true
+    },
+    {
+      "id": 2,
+      "name": "Milk",
+      "price": 1,
+      "description": "Fresh whole milk",
+      "isInStock": true
+    }
+  ],
+  "coffees": [
+    {
+      "id": 1,
+      "title": "Caffè Latte",
+      "ingredients": [1, 2],
+      "description": "Smooth latte with steamed milk",
+      "isInStock": true
+    }
+  ]
+}

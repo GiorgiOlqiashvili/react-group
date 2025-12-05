@@ -1,0 +1,5 @@
+:root{--accent:#333}
+body{margin:0;padding:0;background:#fafafa;color:#111}
+a{color:var(--accent);text-decoration:none}
+button{padding:6px 10px;border:1px solid #ccc;background:#fff;cursor:pointer;border-radius:6px}
+input,textarea,select{font-family:inherit}
